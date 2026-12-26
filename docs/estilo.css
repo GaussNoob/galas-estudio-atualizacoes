@@ -1,16 +1,42 @@
-:root {--bg: #0f1419; --panel: #161c22; --line: #263039; --text: #e6edf3; --dim: #9aa7b3; --accent: #7cc4d8;}
-* {box-sizing: border-box;}
-body {margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;}
-main {max-width: 760px; margin: 0 auto; padding: 48px 20px 80px;}
-header {display: flex; align-items: center; gap: 14px; margin-bottom: 32px;}
-header img {width: 48px; height: 48px; border-radius: 12px;}
-header b {font-size: 20px; letter-spacing: -.2px;}
-nav {display: flex; flex-wrap: wrap; gap: 16px; margin-left: auto; font-size: 14px;}
-a {color: var(--accent);}
-h1 {font-size: 30px; line-height: 1.2; margin: 0 0 8px;}
-h2 {font-size: 19px; margin: 32px 0 6px;}
-p, li {color: var(--dim);}
-.data {font-size: 13px; color: var(--dim);}
-.cartao {background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 20px 0;}
-hr {border: 0; border-top: 1px solid var(--line); margin: 48px 0;}
-footer {margin-top: 56px; font-size: 13px; color: var(--dim);}
+:root{color-scheme:dark;--fundo:#0b0f0e;--painel:#141a18;--linha:#26302c;--texto:#eef4f1;--suave:#a9b7b0;--verde:#94e3bd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.65 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--verde);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--verde);outline-offset:3px;border-radius:4px}
+.faixa{max-width:1160px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
+.topo{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding-block:22px}
+.marca{display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--texto);font-weight:650;font-size:18px;text-decoration:none}
+.marca img{width:36px;height:36px;border-radius:9px}
+.topo nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
+.topo nav a{color:var(--suave);text-decoration:none;padding:6px 0}
+.topo nav a:hover{color:var(--texto)}
+.abre{padding-block:clamp(36px,6vw,76px) clamp(28px,4vw,44px)}
+.abre h1{max-width:17ch;margin:0 0 18px;font-size:clamp(36px,5.6vw,62px);line-height:1.05;letter-spacing:-.025em;font-weight:650;text-wrap:balance}
+.abre p{max-width:60ch;margin:0;font-size:18px;color:var(--suave)}
+.tela{border:1px solid var(--linha);border-radius:14px;box-shadow:0 30px 80px #0009}
+section{padding-block:clamp(44px,6vw,84px)}
+section h2{margin:0 0 12px;font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-.02em;font-weight:650;text-wrap:balance}
+section p,section li{color:var(--suave);max-width:64ch}
+section h3{margin:0 0 4px;font-size:17px;color:var(--texto)}
+.dupla{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,56px);align-items:center}
+.passos{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:18px}
+.passos p{margin:0}
+.filmes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.filmes figure{margin:0}
+.filmes img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px}
+.filmes figcaption{margin-top:8px;font-size:14px;color:var(--suave)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:26px;padding-top:26px;border-top:1px solid var(--linha)}
+.trio p{margin:0}
+.ingles{background:var(--painel);border-block:1px solid var(--linha)}
+.rodape{display:flex;flex-wrap:wrap;gap:8px 22px;padding-block:34px 48px;font-size:14px;color:var(--suave)}
+.texto{max-width:760px}
+.texto h1{font-size:clamp(30px,4vw,40px);line-height:1.12;letter-spacing:-.02em;margin:36px 0 8px}
+.texto h2{font-size:20px;margin:34px 0 6px}
+.texto p,.texto li{color:var(--suave)}
+.texto li b,.texto p b{color:var(--texto)}
+.texto code{font-size:.9em;overflow-wrap:anywhere}
+.texto hr{border:0;border-top:1px solid var(--linha);margin:56px 0 0}
+.data{font-size:14px}
+@media(max-width:860px){.dupla{grid-template-columns:minmax(0,1fr)}.filmes{grid-template-columns:repeat(2,minmax(0,1fr))}.trio{grid-template-columns:minmax(0,1fr);gap:18px}}

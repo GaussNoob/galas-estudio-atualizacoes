@@ -4,33 +4,70 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Galas Estúdio</title>
-<meta name="description" content="Galas Estúdio: app para Windows que cria vídeos animados e publica no YouTube e no TikTok do próprio usuário.">
+<meta name="description" content="Aplicativo para Windows que ajuda criadores a produzir vídeos animados e a publicá-los nos próprios canais do YouTube e do TikTok.">
 <link rel="icon" href="icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<header class="faixa topo">
+  <a class="marca" href="./"><img src="icone.png" alt="" width="36" height="36">Galas Estúdio</a>
+  <nav><a href="#publicar">Publicar</a><a href="#english" lang="en">English</a><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a></nav>
+</header>
 <main>
-  <header><img src="icone.png" alt=""><b>Galas Estúdio</b>
-    <nav><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a></nav></header>
-
-  <h1>Crie vídeos animados e publique nos seus canais</h1>
-  <p>O Galas Estúdio é um aplicativo para Windows que ajuda criadores a produzir vídeos animados (roteiro, cenas, narração e trilha) e a publicá-los nos canais da própria pessoa.</p>
-
-  <div class="cartao">
-    <h2>Publicar no YouTube e no TikTok</h2>
-    <p>Vale para vídeos comuns (horizontais) e para Shorts (verticais, de até 3 minutos). Depois que o vídeo fica pronto, a pessoa escolhe o título, a descrição e a capa, conecta a própria conta com um clique (login oficial do Google ou do TikTok, no navegador) e publica na hora ou agenda. O Galas nunca vê a senha da conta, e só publica o que a pessoa mandar publicar.</p>
+  <div class="faixa abre">
+    <h1>Crie vídeos animados e publique nos seus canais</h1>
+    <p>O Galas Estúdio é um aplicativo para Windows. Você conta a ideia, acompanha roteiro, cenas, narração e trilha, ajusta o que quiser e publica na sua própria conta do YouTube ou do TikTok.</p>
   </div>
+  <div class="faixa"><img class="tela" src="img/publicar.webp" width="1440" height="900" alt="Tela Publicar do Galas Estúdio: capa, conta conectada, quem pode ver no TikTok, legenda e prévia do vídeo"></div>
 
-  <div class="cartao">
-    <h2>Acompanhar o canal</h2>
-    <p>Na tela de Analytics, a pessoa vê as visualizações, curtidas, inscritos e tempo assistido dos próprios vídeos e Shorts do YouTube, lidos com a autorização dela. Esses dados ficam só no computador dela.</p>
+  <section class="faixa">
+    <h2>Da ideia ao vídeo pronto</h2>
+    <p>Escolha um estilo, descreva a história e revise cada etapa. O vídeo é montado no seu computador, em formato horizontal ou vertical.</p>
+    <div class="filmes">
+      <figure><img src="img/vigia.webp" alt="Quadro do curta O vigia do farol" loading="lazy"><figcaption>O vigia do farol</figcaption></figure>
+      <figure><img src="img/pulsos.webp" alt="Quadro do curta Três pulsos" loading="lazy"><figcaption>Três pulsos</figcaption></figure>
+      <figure><img src="img/luz.webp" alt="Quadro do curta A luz que fugiu" loading="lazy"><figcaption>A luz que fugiu</figcaption></figure>
+      <figure><img src="img/correio.webp" alt="Quadro do curta Correio das estrelas" loading="lazy"><figcaption>Correio das estrelas</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="faixa dupla" id="publicar">
+    <div>
+      <h2>Você decide o que vai ao ar</h2>
+      <ol class="passos">
+        <li><h3>Conecte a sua conta</h3><p>O login acontece na página oficial do Google ou do TikTok, no navegador. O Galas nunca vê a sua senha.</p></li>
+        <li><h3>Confira antes de publicar</h3><p>Título, descrição e capa ficam na sua frente, junto com a prévia. No TikTok, você escolhe quem pode ver e se libera comentários, dueto e costura.</p></li>
+        <li><h3>Publique ou agende</h3><p>O envio só começa quando você clica. A fila mostra o andamento e o link do vídeo publicado.</p></li>
+      </ol>
+    </div>
+    <img class="tela" src="img/canais.webp" width="1440" height="660" loading="lazy" alt="Tela Canais conectados, com um botão Conectar para cada rede e uma conta do TikTok conectada">
+  </section>
+
+  <section class="faixa">
+    <h2>Acompanhe os resultados do seu canal</h2>
+    <p>Com a sua autorização, a tela de Analytics reúne os números dos seus próprios vídeos.</p>
+    <div class="trio">
+      <div><h3>YouTube</h3><p>Visualizações, curtidas, comentários, inscritos e tempo assistido de vídeos e Shorts.</p></div>
+      <div><h3>TikTok</h3><p>Visualizações, curtidas, comentários e compartilhamentos dos seus vídeos públicos.</p></div>
+      <div><h3>Sob seu controle</h3><p>Os números ficam no seu computador. Você desconecta a conta quando quiser.</p></div>
+    </div>
+  </section>
+
+  <div class="ingles" id="english" lang="en">
+    <section class="faixa">
+      <h2>Galas Estúdio in English</h2>
+      <p>Galas Estúdio is a Windows desktop app that helps creators produce animated videos, from script and scenes to narration and music, and publish them to their own YouTube and TikTok accounts.</p>
+      <div class="trio">
+        <div><h3>Connect</h3><p>Users sign in on the official Google or TikTok page in their browser. The app never sees their password.</p></div>
+        <div><h3>Review and publish</h3><p>Users edit the title, description and cover, preview the video, choose who can view it and which interactions to allow, then publish now or schedule it. Nothing is posted without their action.</p></div>
+        <div><h3>Follow results</h3><p>With permission, the Analytics screen shows statistics for the user's own YouTube and TikTok videos. These figures stay on the user's computer.</p></div>
+      </div>
+      <p style="margin-top:28px"><a href="privacidade.html#english">Privacy Policy</a> · <a href="termos.html#english">Terms of Service</a></p>
+    </section>
   </div>
-
-  <hr>
-  <h1 lang="en">Galas Estúdio (English)</h1>
-  <p lang="en">Galas Estúdio is a Windows desktop app that helps creators produce animated videos (script, scenes, narration and music) and publish them to their own channels, both regular videos and YouTube Shorts. When a video is ready, the user writes the title and description, picks a cover, connects their own YouTube or TikTok account with one click through the official login page, and posts it right away or at a scheduled time. The app never sees the user's password and only posts what the user explicitly asks it to post. On the Analytics screen, users can see views, likes, subscribers and watch time for their own YouTube videos, read with their authorization and stored only on their computer.</p>
-
-  <footer>Galas Estúdio · <a href="termos.html">Termos / Terms</a> · <a href="privacidade.html">Privacidade / Privacy</a> · <a href="https://github.com/GaussNoob/galas-estudio-atualizacoes/issues">Contato / Contact</a></footer>
 </main>
+<footer class="faixa rodape"><span>Galas Estúdio</span><a href="termos.html">Termos / Terms</a><a href="privacidade.html">Privacidade / Privacy</a><a href="https://github.com/GaussNoob/galas-estudio-atualizacoes/issues">Contato / Contact</a></footer>
 </body>
 </html>
